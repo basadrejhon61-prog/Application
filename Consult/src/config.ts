@@ -1,0 +1,1 @@
+export const API_URL = "http://10.60.62.180/Mobile/api";
